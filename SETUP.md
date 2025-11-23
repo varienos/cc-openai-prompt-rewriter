@@ -19,6 +19,13 @@ pip install -r requirements.txt
 
 ## 2. Configuration
 
+### Hook Registration
+Copy the example settings file to activate the hook:
+
+```bash
+cp .claude/settings.local.json.example .claude/settings.local.json
+```
+
 ### API Key
 The project requires an OpenAI API key. You can set this in a `.env` file or export it globally.
 

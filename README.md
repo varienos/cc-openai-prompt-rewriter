@@ -41,21 +41,21 @@ This project implements a custom hook for Claude Code that intercepts user promp
 
 ## Configuration
 
-The hook is located at `.claude/hooks/cc-openai-prompt-rewriter.py`. Ensure it is executable:
+### Hook Registration
 
-```bash
-chmod +x .claude/hooks/cc-openai-prompt-rewriter.py
-```
+The hook is located at `.claude/hooks/cc-openai-prompt-rewriter.py`. To register it with Claude Code:
 
-To register the hook with Claude Code, ensure your `.claude/settings.local.json` (or global settings) includes:
+1.  **Copy the example settings file:**
+    ```bash
+    cp .claude/settings.local.json.example .claude/settings.local.json
+    ```
 
-```json
-{
-  "hooks": {
-    "UserPromptSubmit": ".claude/hooks/cc-openai-prompt-rewriter.py"
-  }
-}
-```
+2.  **Make the hook executable:**
+    ```bash
+    chmod +x .claude/hooks/cc-openai-prompt-rewriter.py
+    ```
+
+The `settings.local.json` file configures Claude Code to run this hook on every prompt submission. This file is gitignored to allow personal customization.
 
 ### Changing the Model
 
