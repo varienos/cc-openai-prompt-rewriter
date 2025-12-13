@@ -18,7 +18,7 @@ This project implements a custom hook for Claude Code that intercepts user promp
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/varienos/cc-openai-prompt-rewriter
     cd cc-openai-prompt-rewriter
     ```
 
